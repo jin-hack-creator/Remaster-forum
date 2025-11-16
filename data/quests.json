@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Le Golem de Pierre",
+    "type": "Monstre",
+    "difficulty": "Facile",
+    "description": "Affrontez un golem simple pour apprendre les bases des combats de quête.",
+    "rewards": ["50 XP", "10 Gold"]
+  },
+  {
+    "name": "Le Dragon des Cendres",
+    "type": "Boss",
+    "difficulty": "Difficile",
+    "description": "Un boss puissant qui garde un trésor ancien.",
+    "rewards": ["500 XP", "100 Gold", "Carte 'Souffle du Dragon' (x2)"]
+  },
+  {
+    "name": "La Horde de Gobelins",
+    "type": "Monstres",
+    "difficulty": "Moyenne",
+    "description": "Combattez une vague de monstres pour tester votre endurance.",
+    "rewards": ["150 XP", "30 Gold"]
+  }
+]

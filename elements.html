@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arène Master - Essences</title>
+    <link rel="stylesheet" href="css/main.css">
+    <style>
+        .elements-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+        .element-card { background-color: #101013; padding: 2rem; border-radius: 8px; text-align: center; border: 1px solid #222; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .element-card:hover { transform: translateY(-5px); }
+        .element-card .icon { font-size: 3rem; margin-bottom: 1rem; }
+        .element-card h3 { font-size: 1.8rem; margin-bottom: 1rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="rules.html">Règles</a></li>
+                <li><a href="market.html">Marché</a></li>
+                <li><a href="cards.html">Cartes</a></li>
+                <li><a href="quests.html">Quêtes</a></li>
+                <li><a href="ranking.html">Classement</a></li>
+                <li><a href="staff.html">Staff</a></li>
+                <li><a href="community.html">Discord</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="elements-intro">
+            <h1>Les Essences Élémentaires</h1>
+            <p>Chaque duelliste se lie à une essence pour canaliser son pouvoir.</p>
+        </section>
+        <section id="elements-grid" class="elements-grid">
+            <p>Chargement des essences...</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Arène Master. Tous droits réservés.</p>
+        <ul>
+            <li><a href="#">Termes & Conditions</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="staff.html">Staff</a></li>
+            <li><span>Version 1.0.0</span></li>
+        </ul>
+    </footer>
+    <script src="js/elements.js"></script>
+</body>
+</html>

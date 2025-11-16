@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arène Master - Création de Personnage</title>
+    <link rel="stylesheet" href="css/main.css">
+    <style>
+        form { max-width: 600px; margin: 0 auto; background-color: #101013; padding: 2rem; border-radius: 8px; border: 1px solid #222; }
+        .form-group { margin-bottom: 1.5rem; }
+        label { display: block; margin-bottom: 0.5rem; color: #00aaff; }
+        input, select, textarea {
+            width: 100%;
+            padding: 0.8rem;
+            background-color: #0c0c0f;
+            border: 1px solid #333;
+            color: #f0f0f0;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="rules.html">Règles</a></li>
+                <li><a href="cards.html">Cartes</a></li>
+                <li><a href="quests.html">Quêtes</a></li>
+                <li><a href="ranking.html">Classement</a></li>
+                <li><a href="staff.html">Staff</a></li>
+                <li><a href="community.html">Discord</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="creation-intro">
+            <h1>Création de Personnage</h1>
+            <p>Donnez vie à votre duelliste et commencez votre aventure.</p>
+        </section>
+        <section>
+            <form>
+                <div class="form-group">
+                    <label for="name">Nom du personnage</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="element">Essence de départ</label>
+                    <select id="element" name="element">
+                        <option value="eau">🌊 Eau</option>
+                        <option value="glace">❄️ Glace</option>
+                        <option value="foudre">⚡ Foudre</option>
+                        <option value="feu">🔥 Feu</option>
+                        <option value="vent">🌬️ Vent</option>
+                        <option value="air">💨 Air</option>
+                        <option value="terre">🪨 Terre</option>
+                        <option value="tenebres">🌑 Ténèbres</option>
+                        <option value="lumiere">✨ Lumière</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="style">Style de combat</label>
+                    <input type="text" id="style" name="style" placeholder="Ex: Aggressif, Défensif, Stratège...">
+                </div>
+                <div class="form-group">
+                    <label for="history">Histoire (courte)</label>
+                    <textarea id="history" name="history" rows="4"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="avatar">Avatar (URL)</label>
+                    <input type="url" id="avatar" name="avatar" placeholder="https://example.com/avatar.png">
+                </div>
+                <button type="submit" class="button">Créer mon personnage</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Arène Master. Tous droits réservés.</p>
+        <ul>
+            <li><a href="#">Termes & Conditions</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="staff.html">Staff</a></li>
+            <li><span>Version 1.0.0</span></li>
+        </ul>
+    </footer>
+    <script src="js/create-character.js"></script>
+</body>
+</html>

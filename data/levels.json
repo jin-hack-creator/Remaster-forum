@@ -1,0 +1,38 @@
+[
+  {
+    "level": 0,
+    "xp_required": 0,
+    "base_hp": 100,
+    "unlocks": "Accès au deck de départ et aux quêtes de rang G."
+  },
+  {
+    "level": 1,
+    "xp_required": 100,
+    "base_hp": 110,
+    "unlocks": "+1 emplacement dans le deck."
+  },
+  {
+    "level": 2,
+    "xp_required": 250,
+    "base_hp": 120,
+    "unlocks": "Nouvelle carte 'Attaque simple'."
+  },
+  {
+    "level": 3,
+    "xp_required": 500,
+    "base_hp": 130,
+    "unlocks": "Nouvelle carte 'Défense de base'."
+  },
+  {
+    "level": 5,
+    "xp_required": 1000,
+    "base_hp": 150,
+    "unlocks": "Accès aux quêtes de difficulté moyenne."
+  },
+  {
+    "level": 10,
+    "xp_required": 5000,
+    "base_hp": 200,
+    "unlocks": "Déblocage du deuxième emplacement d'essence et du rang F."
+  }
+]

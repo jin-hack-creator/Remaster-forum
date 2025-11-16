@@ -1,0 +1,14 @@
+{
+  "xp_ranking": [
+    { "rank": 1, "name": "Kirito", "level": 55, "xp": 1250000 },
+    { "rank": 2, "name": "Asuna", "level": 52, "xp": 1180000 },
+    { "rank": 3, "name": "Saitama", "level": 50, "xp": 1100500 },
+    { "rank": 4, "name": "Gon", "level": 48, "xp": 950000 },
+    { "rank": 5, "name": "Dazai", "level": 47, "xp": 920000 }
+  ],
+  "quest_ranking": [
+    { "rank": 1, "name": "Luffy", "quests_completed": 152 },
+    { "rank": 2, "name": "Zoro", "quests_completed": 148 },
+    { "rank": 3, "name": "Nami", "quests_completed": 130 }
+  ]
+}

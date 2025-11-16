@@ -1,0 +1,51 @@
+{
+  "attack": [
+    {
+      "name": "Frappe Rapide",
+      "description": "Une attaque simple et rapide.",
+      "uses": 5,
+      "power": 10
+    },
+    {
+      "name": "Vague de Feu",
+      "description": "Une attaque de feu qui touche plusieurs ennemis.",
+      "element": "Feu",
+      "uses": 5,
+      "power": 15
+    }
+  ],
+  "defense": [
+    {
+      "name": "Mur de Glace",
+      "description": "Crée un mur de glace pour bloquer une attaque.",
+      "element": "Glace",
+      "uses": 3,
+      "defense": 20
+    },
+    {
+      "name": "Bouclier Terrestre",
+      "description": "Un bouclier de pierre solide.",
+      "element": "Terre",
+      "uses": 4,
+      "defense": 25
+    }
+  ],
+  "counter": [
+    {
+      "name": "Riposte Fulgurante",
+      "description": "Après avoir paré une attaque, lance une contre-attaque électrique.",
+      "element": "Foudre",
+      "uses": 4,
+      "power": 15
+    }
+  ],
+  "elemental": [
+    {
+      "name": "Souffle du Dragon",
+      "description": "Une puissante attaque de feu qui coûte des HP.",
+      "element": "Feu",
+      "hp_cost": 10,
+      "power": 40
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Eau",
+    "icon": "🌊",
+    "color": "#00aaff",
+    "description": "Maîtrise les courants et les marées."
+  },
+  {
+    "name": "Glace",
+    "icon": "❄️",
+    "color": "#80deea",
+    "description": "Gèle les ennemis et contrôle le terrain."
+  },
+  {
+    "name": "Foudre",
+    "icon": "⚡",
+    "color": "#ffd600",
+    "description": "Frappe vite et fort, paralysant l'adversaire."
+  },
+  {
+    "name": "Feu",
+    "icon": "🔥",
+    "color": "#ff3b3b",
+    "description": "Incinère tout sur son passage avec une fureur dévastatrice."
+  },
+  {
+    "name": "Vent",
+    "icon": "🌬️",
+    "color": "#aed581",
+    "description": "Rapide et insaisissable, utilise la vitesse à son avantage."
+  },
+  {
+    "name": "Air",
+    "icon": "💨",
+    "color": "#e0e0e0",
+    "description": "Contrôle les cieux et les mouvements."
+  },
+  {
+    "name": "Terre",
+    "icon": "🪨",
+    "color": "#8d6e63",
+    "description": "Une défense inébranlable et des attaques massives."
+  },
+  {
+    "name": "Ténèbres",
+    "icon": "🌑",
+    "color": "#7d3af2",
+    "description": "Corrompt et affaiblit, utilisant des tactiques sournoises."
+  },
+  {
+    "name": "Lumière",
+    "icon": "✨",
+    "color": "#ffffff",
+    "description": "Purifie le mal et protège avec une puissance sacrée."
+  }
+]

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arène Master - Cartes</title>
+    <link rel="stylesheet" href="css/main.css">
+    <style>
+        .card-types-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+        .card-category { background-color: #101013; padding: 1.5rem; border-radius: 8px; border: 1px solid #222; }
+        .card-category h3 { border-bottom: 1px solid #333; padding-bottom: 0.5rem; margin-bottom: 1rem; text-transform: capitalize; color: #00aaff; }
+        .card-item { margin-bottom: 1rem; }
+        .card-item p { margin: 0.2rem 0; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="rules.html">Règles</a></li>
+                <li><a href="market.html">Marché</a></li>
+                <li><a href="cards.html">Cartes</a></li>
+                <li><a href="quests.html">Quêtes</a></li>
+                <li><a href="ranking.html">Classement</a></li>
+                <li><a href="staff.html">Staff</a></li>
+                <li><a href="community.html">Discord</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="cards-intro">
+            <h1>Cartes & Techniques</h1>
+            <p>Constituez votre deck avec une variété de cartes stratégiques.</p>
+        </section>
+        <section id="card-types-container" class="card-types-container">
+            <p>Chargement des cartes...</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Arène Master. Tous droits réservés.</p>
+        <ul>
+            <li><a href="#">Termes & Conditions</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="staff.html">Staff</a></li>
+            <li><span>Version 1.0.0</span></li>
+        </ul>
+    </footer>
+
+    <script src="js/cards.js"></script>
+</body>
+</html>

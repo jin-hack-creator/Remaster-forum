@@ -1,0 +1,38 @@
+[
+  {
+    "id": "card_001",
+    "name": "Carte Rare : Dragon de Foudre",
+    "description": "Une carte d'attaque puissante de l'élément Foudre. Disponible en quantité limitée.",
+    "image": "assets/img/items/placeholder_card.png",
+    "price": 5000,
+    "currency": "XP",
+    "type": "Carte"
+  },
+  {
+    "id": "hp_pack_small",
+    "name": "Pack de Soin Mineur",
+    "description": "Restaure 100 HP. Utilisable une fois.",
+    "image": "assets/img/items/placeholder_potion.png",
+    "price": 250,
+    "currency": "XP",
+    "type": "Consommable"
+  },
+  {
+    "id": "level_boost_1",
+    "name": "Parchemin d'Expérience",
+    "description": "Vous accorde instantanément assez d'XP pour passer au niveau suivant.",
+    "image": "assets/img/items/placeholder_scroll.png",
+    "price": 10000,
+    "currency": "XP",
+    "type": "Boost"
+  },
+  {
+    "id": "card_pack_01",
+    "name": "Booster Pack : Origines",
+    "description": "Contient 5 cartes aléatoires, avec une chance d'obtenir une carte Épique.",
+    "image": "assets/img/items/placeholder_pack.png",
+    "price": 1500,
+    "currency": "XP",
+    "type": "Pack"
+  }
+]
